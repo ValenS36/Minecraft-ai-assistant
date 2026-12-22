@@ -1,0 +1,7 @@
+config.json
+state.json
+cmd_queue/
+__pycache__/
+*.pyc
+*.tmp
+.env

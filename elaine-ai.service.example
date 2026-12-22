@@ -1,0 +1,14 @@
+[Unit]
+Description=Elaine AI Minecraft Companion Daemon
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/path/to/elaine-ai
+Environment=MC_SERVER_DIR=/path/to/fabric-server
+ExecStart=/usr/bin/python3 /path/to/elaine-ai/elaine.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
